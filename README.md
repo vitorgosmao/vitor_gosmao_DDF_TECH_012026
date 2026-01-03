@@ -4,15 +4,16 @@ Item 0:
 - Planejamento
     - Fluxograma do projeto
 
-    "`A[Início] --> B[Entendimento do Problema]
+flowchart TD
+    A[Início] --> B[Entendimento do Problema]
     B --> C[Escolha da Base de Dados]
-    C --> D[Ingestão de Dados]
+    C --> D["Ingestão de Dados"]
     D --> F[Exploração dos Dados]
     F --> G[Preparação dos Dados]
     G --> H[Modelagem Analítica / ML]
     H --> I[Visualização e Insights]
-    I --> J[Docuentação e Entrega]
-    J --> K[Fim]`"
+    I --> J[Documentação e Entrega]
+    J --> K[Fim]
 
 Item 1: 
 - Definição da base de dados seguindo o case proposto (e-commerce):
