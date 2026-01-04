@@ -1,0 +1,28 @@
+# Planejamento do Projeto
+
+-  Entendimento do problema 
+   - [x] Objetivo do case
+   - [x] Contexto de negócio 
+- Planejamento
+  - [x] Definição das etapas
+  - [x] Ferramentas
+  - [x] Estimativas de esforço
+- Coleta/Ingestão de dados
+  - [x] Carregamento dos datasets
+- Análise
+  - [x] Estatisticas
+  - [x] Catalogação
+- Tratamento
+  - [ ] Ajuste de tipos
+  - [ ] Padronização
+- Modelagem e Machine Learning
+   - [ ] Split treino/teste
+   - [ ] Modelo simples
+- Avaliação de Modelo
+  - [ ] Métricas
+- Visualização e Insights
+  - [ ] Gráficos
+  - [ ] Conclusões
+- Documentação e Entrega 
+  - [ ] README
+  - [ ] Notebooks
